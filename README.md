@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Aleks Rizman
 
-<!--
-**a-rizman/a-rizman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd-year **Informatics and Communication Technologies** student at the **University of Maribor (UM FERI)**, Slovenia.
 
-Here are some ideas to get you started:
+I'm interested in **databases, IT systems, and telecommunications**, and I enjoy hands-on technical work — especially understanding how different parts of a system fit and work together.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Looking For
+- IT student work or an internship where I can put my knowledge into practice and gain hands-on experience.
+
+## Technical Skills
+- **Databases:** SQL & NoSQL (MySQL, PostgreSQL, MongoDB)
+- **Systems & Infrastructure:** Linux, Docker
+- **Programming & Web:** C#, Python, web technologies
+- **Focus Areas:** Databases, IT systems, telecommunications
+
+## Connect With Me
+- **LinkedIn:** [linkedin.com/in/aleks-rizman](https://www.linkedin.com/in/aleks-rizman)
