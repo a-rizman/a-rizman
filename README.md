@@ -1,4 +1,4 @@
-# Hi, I'm Aleks Rizman
+# Hi, I'm Aleks
 
 3rd-year **Informatics and Communication Technologies** student at the **University of Maribor (UM FERI)**, Slovenia.
 
